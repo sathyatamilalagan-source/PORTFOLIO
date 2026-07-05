@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ============================================================
+     EDIT ME: replace every "Your Name", "your.email@example.com",
+     phone number, and location below with your real details.
+     See READme.md for a full checklist of what to personalize.
+     ============================================================ -->
+
+<title>Your Name | Electrical &amp; Electronics Engineer</title>
+<meta name="title" content="SANDY | Electrical &amp; Electronics Engineer" />
+<meta name="description" content="Portfolio of Your Name, an Electrical and Electronics Engineering graduate specializing in electrical wiring, circuit simulation with Multisim, and system control." />
+<meta name="keywords" content="Your Name, Electrical Engineer, Electronics Engineer, Multisim, System Control, Portfolio, Coimbatore" />
+<meta name="author" content="Your Name" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="SANDY | Electrical &amp; Electronics Engineer" />
+<meta property="og:description" content="Portfolio of Your Name — Electrical &amp; Electronics Engineering graduate." />
+<meta property="og:image" content="assets/images/og-cover.jpg" />
+
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-circuit">
+    <svg viewBox="0 0 120 120" width="90" height="90">
+      <circle cx="60" cy="60" r="46" class="loader-ring" />
+      <circle cx="60" cy="60" r="46" class="loader-ring loader-ring--spin" />
+    </svg>
+    <span class="loader-label">YN</span>
+  </div>
+</div>
+
+<!-- ================= CURSOR GLOW ================= -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ================= SKIP LINK ================= -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <nav class="nav" aria-label="Primary">
+    <a href="#home" class="nav-logo" aria-label="Home">
+      <span class="logo-node"></span>Your<span class="accent-text">Name</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="assets/resume/Your-Name-Resume.pdf" class="btn btn-outline nav-resume-btn" download>Resume</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <canvas class="circuit-canvas" id="circuitCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-copy reveal-up">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Available for opportunities</p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="accent-text">SANDY</span>
+        <br />
+        <span class="typing-wrap">I build <span id="typedText" class="typed-text"></span><span class="type-cursor">|</span></span>
+      </h1>
+      <p class="hero-subtitle">
+        Electrical &amp; Electronics Engineering graduate from Government Polytechnic College, Coimbatore.
+        I work on electrical wiring, circuit simulation in Multisim, and system control — turning
+        signal and current into working systems.
+      </p>
+
+      <div class="hero-actions">
+        <a href="assets/resume/Your-Name-Resume.pdf" class="btn btn-primary" download>
+          <span>Download Resume</span>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+
+      <div class="hero-socials" aria-label="Social links">
+        <a href="#" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05C19.5 8 21 10 21 13.36V23h-4v-8.6c0-2.05-.04-4.7-2.86-4.7-2.87 0-3.31 2.24-3.31 4.55V23h-4V8z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.08.78 2.18v3.23c0 .3.2.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Email" >
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm19 2.4-8.6 6.02a1 1 0 0 1-1.15 0L2 6.4V18h19V6.4zM3.5 5l8.5 5.94L20.5 5h-17z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal-up" aria-hidden="true">
+      <div class="hero-card glass">
+        <svg class="hero-illustration" viewBox="0 0 320 320" width="100%" height="100%">
+          <defs>
+            <linearGradient id="gradA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7C3AED"/>
+              <stop offset="100%" stop-color="#06B6D4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="160" cy="160" r="110" fill="none" stroke="url(#gradA)" stroke-width="1.5" opacity="0.5"/>
+          <circle cx="160" cy="160" r="80" fill="none" stroke="url(#gradA)" stroke-width="1" opacity="0.35" class="spin-slow"/>
+          <g class="pulse-nodes">
+            <circle cx="160" cy="50" r="5" fill="#06B6D4"/>
+            <circle cx="270" cy="160" r="5" fill="#A855F7"/>
+            <circle cx="160" cy="270" r="5" fill="#7C3AED"/>
+            <circle cx="50" cy="160" r="5" fill="#06B6D4"/>
+          </g>
+          <path d="M160 50 L160 110 M270 160 L210 160 M160 270 L160 210 M50 160 L110 160" stroke="url(#gradA)" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="160" cy="160" r="34" fill="rgba(124,58,237,0.15)" stroke="#A855F7" stroke-width="1.5"/>
+          <text x="160" y="167" text-anchor="middle" class="hero-illustration-label">EEE</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+    <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+    <span class="scroll-label">Scroll</span>
+  </a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">About</p>
+    <h2 class="section-title reveal-up">Grounded in fundamentals, built for systems</h2>
+
+    <div class="about-grid">
+      <div class="about-card glass reveal-up">
+        <h3>Career Objective</h3>
+        <p>
+          To grow as an Electrical &amp; Electronics Engineer by applying my knowledge of electrical wiring,
+          circuit simulation, and system control in a role where I can keep learning hands-on and contribute
+          to real, working systems from day one.
+        </p>
+      </div>
+
+      <div class="about-card glass reveal-up">
+        <h3>Who I Am</h3>
+        <p>
+          I'm a recent Electrical and Electronics Engineering graduate from Government Polytechnic College,
+          Coimbatore. My foundation is in electrical wiring, simulating circuits in Multisim, and understanding
+          how control systems keep a process stable. I like taking a system apart — on paper or in
+          simulation — until I understand exactly why it behaves the way it does.
+        </p>
+      </div>
+
+      <div class="about-card glass reveal-up">
+        <h3>How I Work</h3>
+        <p>
+          Methodical and detail-first. Whether it's tracing a wiring diagram or watching a simulated
+          response settle in Multisim, I'd rather verify a system properly than assume it's correct.
+        </p>
+      </div>
+    </div>
+
+    <div class="about-stats reveal-up">
+      <div class="stat">
+        <span class="stat-number" data-target="70">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Diploma Score</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="2">0</span>
+        <span class="stat-label">Languages Spoken</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="1">0</span>
+        <span class="stat-label">Featured Project</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="3">0</span>
+        <span class="stat-label">Core Skills</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="section section-alt" id="education">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Education</p>
+    <h2 class="section-title reveal-up">Academic Timeline</h2>
+
+    <div class="timeline">
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-node"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-tag">Diploma</span>
+          <h3>Electrical and Electronic Engineering</h3>
+          <p class="timeline-org">Government Polytechnic College, Coimbatore</p>
+          <div class="timeline-score">
+            <div class="score-bar"><div class="score-fill" data-score="70"></div></div>
+            <span class="score-value">70%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-node"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-tag">Secondary School</span>
+          <h3>10th Standard, State Board</h3>
+          <p class="timeline-org">State Board School</p>
+          <div class="timeline-score">
+            <div class="score-bar"><div class="score-fill" data-score="70"></div></div>
+            <span class="score-value">70%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Skills</p>
+    <h2 class="section-title reveal-up">What I Work With</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card glass reveal-up">
+        <div class="skill-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+        </div>
+        <h3>Electrical Wiring</h3>
+        <p>Reading and implementing wiring diagrams, circuit layout, and safe electrical installation practice.</p>
+        <div class="skill-meter"><div class="skill-meter-fill" data-level="85"></div></div>
+      </div>
+
+      <div class="skill-card glass reveal-up">
+        <div class="skill-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="1.6" fill="currentColor"/><circle cx="15" cy="12" r="1.6" fill="currentColor"/><circle cx="10" cy="18" r="1.6" fill="currentColor"/></svg>
+        </div>
+        <h3>Multisim</h3>
+        <p>Designing and simulating analog and digital circuits before physical implementation.</p>
+        <div class="skill-meter"><div class="skill-meter-fill" data-level="80"></div></div>
+      </div>
+
+      <div class="skill-card glass reveal-up">
+        <div class="skill-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 8v4l3 2"/></svg>
+        </div>
+        <h3>System Control</h3>
+        <p>Understanding feedback loops and control logic that keep systems stable and predictable.</p>
+        <div class="skill-meter"><div class="skill-meter-fill" data-level="78"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Experience</p>
+    <h2 class="section-title reveal-up">Where I've Trained</h2>
+
+    <div class="timeline timeline--single">
+      <div class="timeline-line" aria-hidden="true"></div>
+      <div class="timeline-item reveal-up">
+        <div class="timeline-node"></div>
+        <div class="timeline-content glass">
+          <span class="timeline-tag">Training</span>
+          <h3>Synapse Robotics</h3>
+          <p class="timeline-org">Assembly Department</p>
+          <p class="timeline-desc">Trained in the Assembly Department, gaining hands-on exposure to the
+            assembly process and how individual components come together into a finished system.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Projects</p>
+    <h2 class="section-title reveal-up">Featured Work</h2>
+
+    <div class="project-grid">
+      <article class="project-card glass reveal-up">
+        <div class="project-media">
+          <svg viewBox="0 0 400 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="240" fill="#0b1024"/>
+            <rect x="150" y="40" width="100" height="160" rx="14" fill="none" stroke="#A855F7" stroke-width="2"/>
+            <rect x="160" y="150" width="80" height="40" fill="#06B6D4" opacity="0.35" class="gauge-fill"/>
+            <line x1="160" y1="70" x2="240" y2="70" stroke="#7C3AED" stroke-width="1.5" opacity="0.6"/>
+            <line x1="160" y1="100" x2="240" y2="100" stroke="#7C3AED" stroke-width="1.5" opacity="0.6"/>
+            <line x1="160" y1="130" x2="240" y2="130" stroke="#7C3AED" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="200" cy="40" r="6" fill="#06B6D4"/>
+          </svg>
+          <span class="project-tag-float">Smart Control System</span>
+        </div>
+        <div class="project-body">
+          <h3>Gas Cylinder Level Monitoring &amp; Indication System</h3>
+          <p>
+            A smart control system project for monitoring gas cylinder levels and indicating status,
+            applying electrical wiring and control-system fundamentals to a real safety use case.
+          </p>
+          <ul class="project-tech" aria-label="Technologies used">
+            <li>Electrical Wiring</li>
+            <li>System Control</li>
+            <li>Multisim</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LANGUAGES ================= -->
+<section class="section section-alt" id="languages">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Languages</p>
+    <h2 class="section-title reveal-up">Languages I Speak</h2>
+
+    <div class="lang-grid">
+      <div class="lang-card glass reveal-up">
+        <span class="lang-flag" aria-hidden="true">அ</span>
+        <h3>Tamil</h3>
+        <p>Native</p>
+      </div>
+      <div class="lang-card glass reveal-up">
+        <span class="lang-flag" aria-hidden="true">Aa</span>
+        <h3>English</h3>
+        <p>Professional Working Proficiency</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <p class="section-eyebrow reveal-up">Contact</p>
+    <h2 class="section-title reveal-up">Let's Build Something</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal-up">
+        <div class="contact-item glass">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M6.6 10.8c1.4 2.7 3.6 4.9 6.3 6.3l2.1-2.1c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.3 0 .7-.2 1l-2.1 2.1z"/></svg>
+          </span>
+          <div>
+            <p class="contact-label">Phone</p>
+            <a href="tel:+910000000000">+91 00000 00000</a>
+          </div>
+        </div>
+
+        <div class="contact-item glass">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm19 2.4-8.6 6.02a1 1 0 0 1-1.15 0L2 6.4V18h19V6.4zM3.5 5l8.5 5.94L20.5 5h-17z"/></svg>
+          </span>
+          <div>
+            <p class="contact-label">Email</p>
+            <a href="mailto:your.email@example.com">your.email@example.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item glass">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2C7.6 2 4 5.6 4 10c0 5.6 8 12 8 12s8-6.4 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+          </span>
+          <div>
+            <p class="contact-label">Location</p>
+            <span>Coimbatore, Tamil Nadu, India</span>
+          </div>
+        </div>
+
+        <div class="map-placeholder glass" role="img" aria-label="Map placeholder showing location in Coimbatore, Tamil Nadu">
+          <svg viewBox="0 0 300 160" width="100%" height="100%">
+            <rect width="300" height="160" fill="#0b1024"/>
+            <path d="M0 120 Q75 90 150 120 T300 120" stroke="#7C3AED" stroke-width="1.5" fill="none" opacity="0.5"/>
+            <path d="M0 90 Q75 60 150 90 T300 90" stroke="#06B6D4" stroke-width="1.5" fill="none" opacity="0.4"/>
+            <circle cx="150" cy="80" r="6" fill="#A855F7"/>
+            <circle cx="150" cy="80" r="12" fill="none" stroke="#A855F7" stroke-width="1.5" class="ping"/>
+          </svg>
+          <span class="map-caption">Map preview — replace with an embedded Google Map</span>
+        </div>
+      </div>
+
+      <form class="contact-form glass reveal-up" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">
+          <span>Send Message</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo"><span class="logo-node"></span>Your<span class="accent-text">Name</span></a>
+      <p>Electrical &amp; Electronics Engineer, building from the circuit up.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Connect</h4>
+      <div class="hero-socials">
+        <a href="#" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05C19.5 8 21 10 21 13.36V23h-4v-8.6c0-2.05-.04-4.7-2.86-4.7-2.87 0-3.31 2.24-3.31 4.55V23h-4V8z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.08.78 2.18v3.23c0 .3.2.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+    </button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

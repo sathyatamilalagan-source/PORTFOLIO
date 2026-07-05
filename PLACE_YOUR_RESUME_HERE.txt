@@ -1,0 +1,9 @@
+Put your real resume PDF in this folder and name it:
+
+    Your-Name-Resume.pdf
+
+This exact filename is already linked from index.html (Download Resume
+button and the "Resume" link in the navbar), so once you drop your PDF
+here with that name, the download buttons will work immediately.
+
+You can delete this text file afterwards.
